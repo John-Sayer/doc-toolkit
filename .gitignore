@@ -1,0 +1,29 @@
+# 盘点输出（含绝对路径，不要提交）
+*.db
+*.db-wal
+*.db-shm
+inventory.db
+example/inventory.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# 本地检查规则（可能含私有词）
+tools/*.local.txt
+*.local.txt
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 临时文件
+tmp/
+*.log
+*.tmp

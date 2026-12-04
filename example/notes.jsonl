@@ -1,0 +1,2 @@
+{"topic": "缓存位置", "conclusion": "离线缓存使用本地 SQLite，查询不依赖网络。", "evidence": "docs/getting-started.md"}
+{"topic": "检索测试", "conclusion": "鲸落协议是用于演示全文搜索的固定词。", "evidence": "docs/getting-started.md"}
